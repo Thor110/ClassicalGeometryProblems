@@ -1,0 +1,17 @@
+{
+  "name": "Paul Sterz",
+  "problem": "dtc",
+  "result": "constructedEdge",
+  "truth": "givenEdge",
+  "scale": null,
+  "method": "Compass Only Construction",
+  "description": "Compass only construction (no straightedge) from the two points (0,0) and (1,0). Found by a run-time optimized randomized depth-first search over compass constructions. 10 circles, 0 lines.",
+  "notes": "Found in a run lasting 12,915 machine hours, during which 6,682,989,247,095 constructions were checked. Also submitted earlier as issue #17.",
+  "ai_assisted": false,
+  "agreed": true,
+  "preview_accuracy": 99.99999999998377,
+  "preview_side": "undersized",
+  "geogebra_url": "https://www.geogebra.org/classic/tzb9dscw",
+  "submitted": "2026-12-10T13:30:00.000Z",
+  "extension_version": "manual"
+}
