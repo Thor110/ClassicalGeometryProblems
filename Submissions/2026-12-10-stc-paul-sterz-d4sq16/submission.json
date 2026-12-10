@@ -1,0 +1,17 @@
+{
+  "name": "Paul Sterz",
+  "problem": "stc",
+  "result": "squareArea",
+  "truth": "circleArea",
+  "scale": null,
+  "method": "Randomized compass search (9 circles) + square",
+  "description": "From the two points (0,0) and (1,0), nine compass circles alone (no straightedge) construct the edge P1 P51 of the square. Found by a run-time optimized randomized depth-first search over compass constructions. The square on P1 P51 is then drawn with lines and circles.",
+  "notes": "Found in a run lasting 12,915 machine hours, during which 6,682,989,247,095 constructions were checked. Also submitted earlier as issue #16.",
+  "ai_assisted": false,
+  "agreed": true,
+  "preview_accuracy": 99.99999999999388,
+  "preview_side": "oversized",
+  "geogebra_url": "https://www.geogebra.org/classic/vg3xrpkm",
+  "submitted": "2026-12-10T13:30:00.000Z",
+  "extension_version": "manual"
+}
